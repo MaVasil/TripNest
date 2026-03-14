@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TripNest | Explore India</title>
+
+<meta name="description" content="TripNest - Plan your India trip with curated destinations, smart budgeting, and travel inspiration." />
+<meta name="theme-color" content="#0ea5e9" />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar" role="banner">
+  <div class="navbar__container">
+    <a href="#home" class="logo" aria-label="TripNest - Home">
+      <span class="logo__icon" aria-hidden="true">
+        <img src="images/logo.png" alt="TripNest Logo" class="logo__image" width="20" height="20" />
+      </span>
+      <span class="logo__text">TripNest</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#home">Home</a></li>
+        <li><a class="nav__link" href="#destinations">Destinations</a></li>
+        <li><a class="nav__link" href="#plan">Travel Plan</a></li>
+        <li><a class="nav__link" href="#summary">Budget Summary</a></li>
+      </ul>
+    </nav>
+
+
+  </div>
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+
+<main>
+  <section id="home" class="hero" aria-label="Hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1 class="hero__title">Explore India with TripNest</h1>
+      <h2 class="hero__subtitle"><span id="typewriter"></span></h2>
+      <p class="hero__copy">
+        Discover the most beautiful destinations in India and plan a smart, budget-savvy journey with curated itineraries.
+      </p>
+      <a href="#destinations" class="hero__cta">Explore Destinations</a>
+    </div>
+  </section>
+
+  <!-- ================= DESTINATIONS SECTION ================= -->
+
+  <section id="destinations" class="section destinations" aria-label="Destinations">
+    <div class="section__header">
+      <h2 class="section__title">Popular Indian Destinations</h2>
+      <p class="section__subtitle">Browse iconic spots, see what to do, and plan your next getaway.</p>
+    </div>
+
+    <div id="destinationGrid" class="destination-grid" aria-live="polite">
+      <!-- Destination cards will be inserted here by JavaScript -->
+    </div>
+  </section>
+
+  <!-- ================= TRAVEL PLAN ================= -->
+
+  <section id="plan" class="section travel-plan" aria-label="Travel Plan">
+    <div class="section__header">
+      <h2 class="section__title">Your Travel Plan</h2>
+      <p class="section__subtitle">Select destinations and we’ll keep track of cost, duration, and people.</p>
+    </div>
+
+    <div class="plan-card">
+      <div class="plan-card__controls">
+        <div class="input-group">
+          <label class="input-label" for="daysInput">Days</label>
+          <input type="number" id="daysInput" min="1" placeholder="e.g. 5" />
+        </div>
+
+        <div class="input-group">
+          <label class="input-label" for="personsInput">Persons</label>
+          <input type="number" id="personsInput" min="1" placeholder="e.g. 2" />
+        </div>
+
+        <div class="input-hint">
+          Tip: Add a destination first, then adjust days and persons.
+        </div>
+      </div>
+
+      <div class="plan-table-wrap">
+        <table class="plan-table">
+          <thead>
+            <tr>
+              <th>Destination</th>
+              <th>Days</th>
+              <th>Persons</th>
+              <th>Est. Cost (₹)</th>
+              <th class="u-sr-only">Remove</th>
+            </tr>
+          </thead>
+          <tbody id="planTableBody">
+            <!-- Travel plan rows inserted by JavaScript -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BUDGET SUMMARY ================= -->
+
+<section id="summary" class="budget-summary">
+
+<h2 class="section-title">
+Trip Budget Summary
+</h2>
+
+<div class="summary-container">
+
+<div class="summary-box">
+<h3>Total Destinations</h3>
+<p id="totalDestinations">0</p>
+</div>
+
+<div class="summary-box">
+<h3>Total Days</h3>
+<p id="totalDays">0</p>
+</div>
+
+<div class="summary-box">
+<h3>Total Budget</h3>
+<p id="totalBudget">₹0</p>
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer" aria-label="Footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="footer__logo" aria-hidden="true">🌍</span>
+      <span class="footer__title">TripNest</span>
+    </div>
+    <p>© 2026 TripNest</p>
+    <p class="footer__credits">Developed by Mohammed Abdul Vasil</p>
+  </div>
+</footer>
+]=
+<!-- ================= TOAST ================= -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- ================= SCRIPT ================= -->
+<script src="script.js"></script>
+
+</body>
+</html>
